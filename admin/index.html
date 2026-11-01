@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://prvutloyioqvinazvgow.supabase.co; connect-src https://prvutloyioqvinazvgow.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>RoomsNmates | Owner workspace</title>
+  <meta name="description" content="Restricted RoomsNmates owner workspace.">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <span class="brand">RoomsNmates<span class="brand-dot">.</span></span>
+    <span class="workspace-label">Owner workspace</span>
+    <button id="signout" class="quiet" hidden data-testid="button-signout">Sign out</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="login" class="login-panel" aria-labelledby="login-title">
+      <p class="eyebrow">RESTRICTED ACCESS</p>
+      <h1 id="login-title">Your member directory.</h1>
+      <p class="muted">Sign in with your existing RoomsNmates owner account.</p>
+      <form id="login-form">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="username" required maxlength="254" data-testid="input-email">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="256" data-testid="input-password">
+        <label class="checkbox"><input id="show-password" type="checkbox" data-testid="input-show-password"> Show password</label>
+        <button id="signin" class="primary" type="submit" data-testid="button-signin">Sign in</button>
+      </form>
+      <p id="login-status" role="status" aria-live="polite"></p>
+      <div class="privacy-note"><strong>Private by permission, not by address.</strong><p>Only the authorized owner can load member information. Your session stays in this tab and ends after 15 minutes of inactivity.</p></div>
+    </section>
+    <section id="directory" hidden aria-labelledby="directory-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">ROOMSNMATES / MEMBERS</p><h1 id="directory-title">Member directory</h1><p id="owner-label" class="muted" data-testid="text-owner"></p></div>
+        <button id="refresh" class="secondary" data-testid="button-refresh">Refresh records</button>
+      </div>
+      <p id="summary" class="summary" data-testid="text-summary"></p>
+      <p class="scope-note">Account records include owner and test accounts. These are not install counts or verified paying-customer counts.</p>
+      <form id="filters" class="filters">
+        <div class="search-field"><label for="search">Search members</label><input id="search" type="search" placeholder="Name, email, or city" maxlength="200" data-testid="input-search"></div>
+        <div><label for="filter">Show</label><select id="filter" data-testid="select-filter"><option value="all">All accounts</option><option value="incomplete">Incomplete setup</option><option value="no_photo">No profile photo</option><option value="active_play">Active Play subscription</option><option value="suspended">Suspended accounts</option></select></div>
+        <button type="submit" class="primary" data-testid="button-search">Apply</button>
+        <button id="clear" type="button" class="quiet" data-testid="button-clear">Clear</button>
+      </form>
+      <p id="directory-status" role="status" aria-live="polite" data-testid="text-directory-status"></p>
+      <div id="members" data-testid="list-members"></div>
+      <div class="pagination"><span id="result-count" class="muted" data-testid="text-result-count"></span><div><button id="previous" class="secondary" data-testid="button-previous">Previous</button><button id="next" class="secondary" data-testid="button-next">Next</button></div></div>
+      <footer><p id="updated" class="muted"></p><p>Last sign-in is an authentication timestamp, not an app-exit or last-activity tracker. Trial versus paid billing phases are not recorded here.</p></footer>
+    </section>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-header"><h2 id="detail-title">Member profile</h2><button id="close-detail" class="secondary" data-testid="button-close-detail">Close</button></div><div id="detail-content"></div></dialog>
+  <noscript>This workspace requires JavaScript. Member information remains protected by server-side owner permissions.</noscript>
+</body>
+</html>
