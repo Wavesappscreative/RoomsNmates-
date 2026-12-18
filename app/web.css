@@ -1,0 +1,7 @@
+body.web-boot #app{visibility:hidden}
+/* Keep form fields at 16px so iPhone Safari does not zoom in on focus */
+input,select,textarea{font-size:max(16px,1em)}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh}
+@media (min-width:1800px){main{max-width:1500px}}
+input,select,textarea{color-scheme:dark}

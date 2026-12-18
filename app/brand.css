@@ -1,0 +1,12 @@
+.brand-supplied {gap:8px;flex-shrink:0}
+.brand-supplied .brand-symbol {width:36px;height:36px;object-fit:contain;flex-shrink:0;border-radius:8px}
+.brand-supplied .brand-wordmark {width:142px;height:24px;object-fit:contain;background:white;border-radius:4px;padding:3px;flex-shrink:0}
+@media(max-width:600px) {
+  .topbar .brand-supplied {gap:5px}
+  .topbar .brand-symbol {width:28px;height:28px}
+  .topbar .brand-wordmark {width:111px;height:22px}
+  .topbar {gap:8px}
+}
+@media(max-width:350px) {
+  .topbar .brand-symbol {display:none}
+}
