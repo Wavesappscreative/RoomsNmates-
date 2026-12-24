@@ -9,7 +9,7 @@
   <title>RoomsNmates | Owner workspace</title>
   <meta name="description" content="Restricted RoomsNmates owner workspace.">
   <link rel="stylesheet" href="./style.css">
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +43,7 @@
       <p class="scope-note">Account records include owner and test accounts. These are not install counts or verified paying-customer counts.</p>
       <form id="filters" class="filters">
         <div class="search-field"><label for="search">Search members</label><input id="search" type="search" placeholder="Name, email, or city" maxlength="200" data-testid="input-search"></div>
-        <div><label for="filter">Show</label><select id="filter" data-testid="select-filter"><option value="all">All accounts</option><option value="incomplete">Incomplete setup</option><option value="no_photo">No profile photo</option><option value="active_play">Active Play subscription</option><option value="suspended">Suspended accounts</option></select></div>
+        <div><label for="filter">Show</label><select id="filter" data-testid="select-filter"><option value="all">All accounts</option><option value="incomplete">Incomplete setup</option><option value="no_photo">No profile photo</option><option value="active_play">Active subscription</option><option value="suspended">Suspended accounts</option></select></div>
         <button type="submit" class="primary" data-testid="button-search">Apply</button>
         <button id="clear" type="button" class="quiet" data-testid="button-clear">Clear</button>
       </form>
